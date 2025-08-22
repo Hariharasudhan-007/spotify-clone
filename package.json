@@ -1,0 +1,18 @@
+{
+  "name": "spotify-clone",
+  "version": "1.0.0",
+  "description": "A Spotify clone music player",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "spotify",
+    "clone",
+    "music",
+    "player"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
